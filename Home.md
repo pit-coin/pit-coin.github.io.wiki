@@ -1,1 +1,1 @@
-Welcome to the pit-coin.github.io wiki!
+Welcome to the pitcoin wiki!
